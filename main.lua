@@ -1,5 +1,5 @@
 local api = require("api")
-local file = "thiccbars\\data\\_global.lua"
+local file = "thiccbars\\.data\\_global.lua"
 local CreateSlider =  require('thiccbars/util/slider') 
 local checkButton = require('thiccbars/util/check_button')
 local globals = require("thiccbars//common")
@@ -13,7 +13,7 @@ local thicc_addon = {
   name = "Thicc Bars",
   author = "Delarme",
   desc = "Nameplate overhaul addon.",
-  version = "1.6.2.6"
+  version = "1.6.2.7"
 }
 local widthoff = 0
 local width = 64 
@@ -437,7 +437,6 @@ local function hijackOnDrag(arg)
 end
 
 local function hijackWatchedOnDrag(arg)
-    
   ondragoldwatched(arg)
   --if player is moving the window we escape
   if api.Input:IsShiftKeyDown() then
